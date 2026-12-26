@@ -1,72 +1,58 @@
-# Personal Gym Tracker PWA
+# FORM — Personal Gym Tracker V2
 
-A free, offline-capable, single-user workout logger for iPhone. No account, server database, analytics, ads, subscription, or third-party API.
+A mobile-first, installable PWA for logging Push/Pull sessions by the workout you actually perform, not by weekday. Interface labels are Vietnamese; exercise names and gym terminology remain in English where appropriate.
 
-## Preloaded routine
+## What's included
 
-The V2 four-day split is included exactly as recovered from the user's 29 Nov 2026 program:
+- Four editable templates: Push A, Pull A, Push B, Pull B.
+- Start a Push or Pull session on any date. Skipping Thursday and training Friday does not break the cycle.
+- Smart suggestion for A/B based on the most recent completed session, with the option to choose the other template.
+- Exercise library imported from the `Exercises` sheet only: 46 populated rows, consolidated to 45 unique exercise names (the duplicate Seated Cable Row entry is consolidated).
+- The latest recorded workbook load/value and date are shown for each exercise.
+- Supports free-form loads such as `22.5kg`, `15kg/b`, `Mức 4`, `BW`, or `Assisted 20kg`.
+- Per-set load, reps, RIR and completion tick; add/remove sets; add/remove/reorder template exercises.
+- Session date can be changed. Session drafts auto-save while entering set data.
+- Session history, category-level logged-set overview, JSON backup/restore and CSV export.
+- Local storage and offline shell caching. No account, paid API, subscription or server database.
 
-- Tuesday — Push A
-  - Incline Dumbbell Press — 3 × 8–12
-  - Vertical Chest Press — 3 × 8–12
-  - Seated DB Lateral Raise — 3 × 10–20
-  - Cable Lateral Raise — 3 × 10–20
-  - Overhead Cable Triceps Extension — 3 × 10–15
-  - Hack Squat — 3 × 8–12
-- Thursday — Pull A
-  - Pull-up / Chin-up — 3 × 8–12
-  - Cable Lat Pulldown — 3 × 8–12
-  - Seated Cable Row — 2 × 8–12
-  - Chest-Supported Row — 2 × 8–12
-  - Pec Deck Reverse — 3 × 12–20
-  - Incline DB Curl — 3 × 8–12
-  - Cable Crunch — 3 × 10–15
-- Saturday — Push B
-  - Incline Dumbbell Press — 3 × 8–12
-  - Vertical Chest Press — 3 × 8–12
-  - Seated DB Lateral Raise — 3 × 10–20
-  - Cable Lateral Raise — 3 × 10–20
-  - EZ-Bar Skull Crusher — 3 × 8–12
-  - Cable Pushdown — 3 × 10–15
-  - Lying Leg Curl — 3 × 10–15
-- Sunday — Pull B
-  - Pull-up / Chin-up — 3 × 8–12
-  - Single-Arm Cable Lat Pulldown — 3 × 8–12
-  - Chest-Supported Row — 2 × 8–12
-  - Seated Cable Row — 2 × 8–12
-  - Pec Deck Reverse — 3 × 12–20
-  - Preacher Curl — 3 × 8–12
-  - DB Hammer Curl — 3 × 8–12
-  - Hanging Leg Raise — 3 × 8–15
+## Workbook data and limitations
 
-RIR target: 1–3. Weight fields start blank because no verified working weights were available. For repeat exercises, the latest logged set weights are suggested automatically; reps are entered for the current session.
+- Only the `Exercises` sheet was used. The other two sheets were intentionally ignored.
+- The workbook contains exercise names and date-stamped load/level values, but does not contain reliable set-by-set reps, RIR, or a definitive Push A/Pull A/Push B/Pull B assignment. V2 imports the last value/date as a reference; it does not invent historical reps or RIR.
+- The last record is selected by the maximum actual date in the header, not simply the rightmost non-empty cell. The workbook contains one out-of-sequence date header.
+- The default four templates and set/rep targets are editable starting points. They are not claimed to be a reconstruction of undocumented daily splits in Excel. Review the templates before your first real workout.
+- Some muscle-description cells in the workbook appear inconsistent with exercise names (for example, triceps isolation rows labelled as upper trapezius). V2 classifies exercises by their names for navigation and does not treat those percentage descriptions as validated scientific stimulus data.
+- Values such as `Mức 13` remain text machine-level labels; they are not converted to kilograms. `Yes` records are shown as historical entries but are not inserted into the load input.
 
-## Deploy free with GitHub Pages
+## Deploy V2 to your existing GitHub Pages site
 
-1. On a computer or iPhone browser, sign in to GitHub and create a new **public** repository, e.g. `personal-gym-tracker`. Public repositories can use GitHub Pages on the free plan.
-2. Upload the contents of this folder to the repository root. The root must contain `index.html`, `app.js`, `styles.css`, `manifest.webmanifest`, `sw.js`, and both icon PNG files. Do not upload only the ZIP file.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then click **Save**.
-6. Wait for the Pages deployment to complete. Your URL will look like `https://YOUR-USERNAME.github.io/personal-gym-tracker/`.
-7. Open that HTTPS URL in **Safari on iPhone**. Tap **Share → Add to Home Screen**. If offered, enable **Open as Web App**, then tap **Add**.
-8. Launch the new Home Screen icon. Complete a test workout with dummy values, export a JSON backup, and verify the backup file is present. Delete the dummy workout only after confirming the backup.
+1. Download and unzip `personal-gym-tracker-v2.zip`.
+2. Open your existing GitHub repository `personal-gym-tracker`.
+3. Replace the old app files with **all files from inside** the unzipped `personal-gym-tracker-v2` folder. Keep `index.html` at repository root.
+4. On GitHub, use **Add file → Upload files**, drag in the V2 files, and commit the changes. If GitHub shows old files that are not in V2, remove old app assets (`app.js`, `styles.css`, `sw.js`, old manifest/icons) so there is no ambiguity. Do not delete repository settings.
+5. Keep GitHub Pages configured as `Deploy from a branch` → `main` → `/(root)`.
+6. Wait for the Pages deployment to finish, then open the same `github.io` URL.
+7. On iPhone Safari, reload the page. If the previous version remains cached, close the installed web app, open the URL in Safari and reload once. V2 uses a new service-worker cache name and replaces the old shell after activation.
+8. If you already logged real workouts in V1, open V1 first and use Settings → Export backup. After V2 is published, open V2 → Settings → Import backup and select the V1 JSON file. V2 includes a migration path for the V1 export format; mapped exercise names are matched to the new library and unmatched old exercises are retained as custom exercises.
+9. Add to Home Screen again if the old app name/icon remains: Safari Share → Add to Home Screen.
 
-## Data and backup
+## Use
 
-- Workouts and drafts are stored in IndexedDB in the browser's local site storage.
-- Export JSON regularly using **Settings → Export backup**. This includes workouts and drafts.
-- Import a JSON backup using **Settings → Import backup**. Records with matching IDs are replaced; other records remain.
-- CSV export is for spreadsheet analysis; JSON is the full restore format.
-- Do not clear Safari website data or delete the app before exporting a backup. Local data is not synced between devices.
+- Today → Push or Pull → accept the suggested A/B template or choose the alternative.
+- The app suggests the next matching session in the four-workout cycle based on your last completed session. It does not force a weekday.
+- The latest exercise record appears above each exercise. The load field is prefilled where the previous value is a usable load/level.
+- Enter actual load, reps and RIR for each set. The load field accepts free text so dumbbell-per-hand and machine-level notation both work.
+- Tick the checkmark when a set is completed. Add or remove sets as needed.
+- Edit split on the home screen to add, remove or reorder exercises in each template.
+- Settings → Export backup to download JSON. Import backup replaces the current local log after confirmation. CSV exports one row per set for Excel.
 
-## Updating the app
+## Data storage
 
-Upload changed app files to the same repository. The service worker cache version is `personal-gym-tracker-v1`; increment that string in `sw.js` when shipping a new version so installed copies refresh their cached assets.
+Workout records are stored in local browser/app storage on the device, not in GitHub. Export JSON regularly, especially before clearing Safari website data, changing phones, or reinstalling the web app. Depending on iOS behavior, Safari and an installed Home Screen web app can maintain separate website data stores; export the backup from the same app context where you log workouts. V1 uses IndexedDB and V2 uses localStorage; use the V1 JSON export/import migration above if you need to carry old sessions forward.
 
-## Notes
+## Technical checks
 
-- This first version is intentionally local-only. GitHub Pages hosts the app code, not personal workout data.
-- The app uses the browser's local date to determine the scheduled session.
-- Rest days show the next scheduled workout; they do not create a workout record until started.
-- Muscle volume counts completed logged sets by each exercise's primary muscle group. It does not estimate secondary-muscle overlap.
+- `app.js` passes JavaScript syntax validation.
+- `exercises.json` and `manifest.webmanifest` are valid JSON.
+- All default template exercise names match entries in the imported library.
+- HTTPS is provided automatically by GitHub Pages; service worker/PWA installation requires HTTPS or localhost.
