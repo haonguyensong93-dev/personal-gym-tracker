@@ -1,494 +1,354 @@
 [
   {
-    "sourceRow": 4,
-    "name": "Smith Machine Bench Press",
-    "sourceName": "Smith Machine Bench Press",
-    "muscleDescription": "Middle chest 55%, triceps 25%, anterior deltoid (vai trước) 20%",
-    "lastRecord": {
-      "date": "2025-10-27",
-      "value": "15kg/b"
-    },
-    "category": "Chest"
-  },
-  {
-    "sourceRow": 5,
-    "name": "Barbell bench press",
-    "sourceName": "(compound) Barbell bench press",
-    "muscleDescription": "Middle + upper chest 50%, triceps 30%, anterior deltoid (vai trước) 20%",
-    "lastRecord": {
-      "date": "2026-07-11",
-      "value": "22.5kg/b"
-    },
-    "category": "Chest"
-  },
-  {
-    "sourceRow": 6,
-    "name": "Chest Press Machine Weight Bench",
-    "sourceName": "(compound) Chest Press Machine Weight Bench",
-    "muscleDescription": "",
-    "lastRecord": {
-      "date": "2026-05-02",
-      "value": "20kg/b"
-    },
-    "category": "Chest"
-  },
-  {
-    "sourceRow": 7,
-    "name": "Incline Dumbbell Press",
-    "sourceName": "(compound) Incline Dumbbell Press",
-    "muscleDescription": "Upper chest 50%, anterior deltoid (vai trước) 30%, triceps 20%",
-    "lastRecord": {
-      "date": "2026-12-22",
-      "value": "25kg/b"
-    },
-    "category": "Other"
-  },
-  {
-    "sourceRow": 8,
-    "name": "Incline Chest Press Machine",
-    "sourceName": "Incline Chest Press Machine",
-    "muscleDescription": "Upper chest 55%, anterior deltoid (vai trước) 25%, triceps 20%",
-    "lastRecord": {
-      "date": "2026-08-25",
-      "value": "25kg/b"
-    },
-    "category": "Chest"
-  },
-  {
-    "sourceRow": 9,
-    "name": "Vertical Chest Press",
-    "sourceName": "(compound) Vertical Chest Press",
-    "muscleDescription": "",
-    "lastRecord": {
-      "date": "2026-12-22",
-      "value": "Mức 20"
-    },
-    "category": "Chest"
-  },
-  {
-    "sourceRow": 10,
-    "name": "Standing Multi Flight",
-    "sourceName": "Standing Multi Flight",
-    "muscleDescription": "",
-    "lastRecord": {
-      "date": "2026-08-25",
-      "value": "Mức 20"
-    },
-    "category": "Chest"
-  },
-  {
-    "sourceRow": 11,
-    "name": "Pec Deck Fly / Machine Chest Fly",
-    "sourceName": "Pec Deck Fly / Machine Chest Fly",
-    "muscleDescription": "Chest (inner emphasis) 80%, anterior deltoid (vai trước) 15%, biceps (tay trước – ổn định) 5%",
-    "lastRecord": {
-      "date": "2026-07-22",
-      "value": "Mức 12"
-    },
-    "category": "Chest"
-  },
-  {
-    "sourceRow": 12,
-    "name": "Dumbbell Lateral Raise (seated)",
-    "sourceName": "Dumbbell Lateral Raise (seated)",
-    "muscleDescription": "Lateral deltoid (vai giữa) 75%, anterior deltoid (vai trước) 15%, upper trapezius (cơ cầu vai trên) 10%",
-    "lastRecord": {
-      "date": "2026-12-22",
-      "value": "15kg/b"
-    },
-    "category": "Shoulders"
-  },
-  {
-    "sourceRow": 13,
-    "name": "Barbell Upright row",
-    "sourceName": "Barbell Upright row",
-    "muscleDescription": "",
-    "lastRecord": {
-      "date": "2026-11-28",
-      "value": "30kg"
-    },
-    "category": "Shoulders"
+    "sourceRow": 44,
+    "name": "45-Degree Leg Press Machine",
+    "sourceName": "(compound) 45-Degree Leg Press Machine",
+    "muscleDescription": "Quadriceps (đùi trước) 50%, gluteus maximus (mông lớn) 30%, hamstrings (đùi sau) 20%",
+    "category": "Quadriceps",
+    "loadMode": "load"
   },
   {
     "sourceRow": 14,
     "name": "Arsenal lateral raise",
     "sourceName": "Arsenal lateral raise",
     "muscleDescription": "",
-    "lastRecord": {
-      "date": "2026-08-25",
-      "value": "Mức 9"
-    },
-    "category": "Shoulders"
-  },
-  {
-    "sourceRow": 15,
-    "name": "EZ-Bar Skull Crusher",
-    "sourceName": "EZ-Bar Skull Crusher",
-    "muscleDescription": "Upper trapezius (cơ cầu vai trên) 80%, levator scapulae (cơ nâng vai) 15%, rear deltoid (vai sau) 5%",
-    "lastRecord": {
-      "date": "2026-12-22",
-      "value": "25kg"
-    },
-    "category": "Triceps"
-  },
-  {
-    "sourceRow": 16,
-    "name": "Straight/V-Bar Cable Pushdown",
-    "sourceName": "Straight/V-Bar Cable Pushdown",
-    "muscleDescription": "Upper trapezius (cơ cầu vai trên) 80%, levator scapulae (cơ nâng vai) 15%, rear deltoid (vai sau) 5%",
-    "lastRecord": {
-      "date": "2026-12-22",
-      "value": "Mức 13"
-    },
-    "category": "Triceps"
-  },
-  {
-    "sourceRow": 17,
-    "name": "Dumbbell Seated Shoulder Press",
-    "sourceName": "Dumbbell Seated Shoulder Press",
-    "muscleDescription": "Anterior deltoid (vai trước) 50%, lateral deltoid (vai giữa) 25%, triceps (tay sau) 15%, upper chest (ngực trên) 5%, core & stabilizers (cơ trung tâm & ổn định vai) 5%",
-    "lastRecord": {
-      "date": "2026-01-17",
-      "value": "12.5kg/b"
-    },
-    "category": "Shoulders"
-  },
-  {
-    "sourceRow": 18,
-    "name": "Barbell Front Raise",
-    "sourceName": "Barbell Front Raise",
-    "muscleDescription": "Anterior deltoid (vai trước) 70%, upper chest (ngực trên) 15%, core & stabilizers (cơ trung tâm & ổn định thân) 15%",
-    "lastRecord": {
-      "date": "2025-12-13",
-      "value": "15kg"
-    },
-    "category": "Shoulders"
-  },
-  {
-    "sourceRow": 19,
-    "name": "Cable lateral raise",
-    "sourceName": "Cable lateral raise",
-    "muscleDescription": "Lateral deltoid (vai giữa) 60–65%, anterior deltoid (vai trước) 20–25%, upper trapezius (cơ cầu vai trên) 10–15%, rotator cuff & scapular stabilizers (ổn định vai – bả vai) 5–10%",
-    "lastRecord": {
-      "date": "2026-12-22",
-      "value": "Mức 4"
-    },
-    "category": "Shoulders"
-  },
-  {
-    "sourceRow": 20,
-    "name": "Plate-Loaded Shoulder Press",
-    "sourceName": "Plate-Loaded Shoulder Press",
-    "muscleDescription": "Anterior deltoid (vai trước) 55%, lateral deltoid (vai giữa) 20%, triceps 15%, upper chest (ngực trên) 10%",
-    "lastRecord": {
-      "date": "2026-01-10",
-      "value": "25kg/b"
-    },
-    "category": "Shoulders"
-  },
-  {
-    "sourceRow": 21,
-    "name": "Machine Shoulder Press",
-    "sourceName": "(compound) Machine Shoulder Press",
-    "muscleDescription": "Anterior deltoid (vai trước) 45%, lateral deltoid (vai giữa) 25%, triceps 20%, upper chest (ngực trên) 10%",
-    "lastRecord": {
-      "date": "2026-06-16",
-      "value": "35kg/b"
-    },
-    "category": "Shoulders"
-  },
-  {
-    "sourceRow": 22,
-    "name": "Rotary Lat Pulldown (Muscle D)",
-    "sourceName": "Rotary Lat Pulldown (Muscle D)",
-    "muscleDescription": "Latissimus dorsi (cơ xô) 60%, biceps (cơ tay trước) 20%, mid-back (lưng giữa: rhomboids – cơ trám & trapezius – cơ thang) 20%",
-    "lastRecord": {
-      "date": "2026-03-15",
-      "value": "35kg/b"
-    },
-    "category": "Back"
-  },
-  {
-    "sourceRow": 23,
-    "name": "Cable Chest Fly (high to low)",
-    "sourceName": "Cable Chest Fly (high to low)",
-    "muscleDescription": "Upper + inner chest 70%, anterior deltoid (vai trước) 20%, triceps 10%",
-    "lastRecord": {
-      "date": "2026-02-22",
-      "value": "Mức 4"
-    },
-    "category": "Chest"
-  },
-  {
-    "sourceRow": 24,
-    "name": "Weight Assisted Chin",
-    "sourceName": "(compound) Weight Assisted Chin",
-    "muscleDescription": "",
-    "lastRecord": {
-      "date": "2026-05-03",
-      "value": "Mức 3"
-    },
-    "category": "Back"
-  },
-  {
-    "sourceRow": 25,
-    "name": "Selectorized Lat Pulldown Machine",
-    "sourceName": "Selectorized Lat Pulldown Machine",
-    "muscleDescription": "",
-    "lastRecord": {
-      "date": "2026-08-16",
-      "value": "40kg/b"
-    },
-    "category": "Back"
-  },
-  {
-    "sourceRow": 26,
-    "name": "Chinup / Pullup",
-    "sourceName": "Chinup / Pullup",
-    "muscleDescription": "",
-    "lastRecord": {
-      "date": "2026-12-24",
-      "value": "Yes"
-    },
-    "category": "Back"
-  },
-  {
-    "sourceRow": 27,
-    "name": "Cable Lat Pulldown",
-    "sourceName": "(compound) Cable Lat Pulldown",
-    "muscleDescription": "Latissimus dorsi (cơ xô) 55%, biceps (cơ tay trước) 25%, rear deltoid (vai sau) & mid-back (lưng giữa) 20%",
-    "lastRecord": {
-      "date": "2026-12-24",
-      "value": "Mức 19"
-    },
-    "category": "Back"
-  },
-  {
-    "sourceRow": 28,
-    "name": "Seated Cable Row",
-    "sourceName": "(compound) Seated Cable Row",
-    "muscleDescription": "Mid-back (lưng giữa) 45%, latissimus dorsi (cơ xô) 30%, biceps (cơ tay trước) 25%",
-    "lastRecord": {
-      "date": "2026-12-24",
-      "value": "Mức 19"
-    },
-    "category": "Back"
-  },
-  {
-    "sourceRow": 30,
-    "name": "T-Bar Row Machine",
-    "sourceName": "T-Bar Row Machine",
-    "muscleDescription": "Mid-back (lưng giữa) 40%, latissimus dorsi (cơ xô) 35%, biceps (cơ tay trước) 25%",
-    "lastRecord": null,
-    "category": "Back"
-  },
-  {
-    "sourceRow": 31,
-    "name": "Face Pull (Cable)",
-    "sourceName": "Face Pull (Cable)",
-    "muscleDescription": "Rear deltoid (vai sau) 40%, mid & lower trapezius (cơ thang giữa & dưới) 35%, rotator cuff (nhóm xoay vai) 25%",
-    "lastRecord": {
-      "date": "2026-08-30",
-      "value": "Mức 20"
-    },
-    "category": "Rear delts"
-  },
-  {
-    "sourceRow": 32,
-    "name": "Pec Deck Reverse",
-    "sourceName": "Pec Deck Reverse",
-    "muscleDescription": "Rear deltoid (vai sau) 45%, mid & lower trapezius (cơ thang giữa & dưới) 35%, external rotators (cơ xoay ngoài vai) 20%",
-    "lastRecord": {
-      "date": "2026-12-24",
-      "value": "Mức 10"
-    },
-    "category": "Rear delts"
-  },
-  {
-    "sourceRow": 33,
-    "name": "Seated Incline Dumbbell Biceps Curl",
-    "sourceName": "Seated Incline Dumbbell Biceps Curl",
-    "muscleDescription": "Biceps brachii (cơ tay trước) 70%, brachialis (cơ cánh tay) 20%, brachioradialis (cơ cẳng tay ngoài) 10%",
-    "lastRecord": {
-      "date": "2026-07-26",
-      "value": "10kg/b"
-    },
-    "category": "Biceps"
-  },
-  {
-    "sourceRow": 34,
-    "name": "Reverse biceps curl",
-    "sourceName": "Reverse biceps curl",
-    "muscleDescription": "",
-    "lastRecord": {
-      "date": "2026-12-24",
-      "value": "Mức 10"
-    },
-    "category": "Biceps"
-  },
-  {
-    "sourceRow": 35,
-    "name": "Barbell Biceps Curl",
-    "sourceName": "Barbell Biceps Curl",
-    "muscleDescription": "Biceps brachii (cơ tay trước) 70%, brachialis (cơ cánh tay) 20%, forearms (cẳng tay) 10%",
-    "lastRecord": {
-      "date": "2026-08-29",
-      "value": "25kg"
-    },
-    "category": "Biceps"
-  },
-  {
-    "sourceRow": 36,
-    "name": "Dumbbell Biceps Curl",
-    "sourceName": "Dumbbell Biceps Curl",
-    "muscleDescription": "Biceps brachii (cơ tay trước) 65%, brachialis (cơ cánh tay) 20%, brachioradialis (cơ cẳng tay ngoài) 15%",
-    "lastRecord": {
-      "date": "2026-12-24",
-      "value": "12.5kg/b"
-    },
-    "category": "Biceps"
-  },
-  {
-    "sourceRow": 37,
-    "name": "Preacher Curl Machine",
-    "sourceName": "Preacher Curl Machine",
-    "muscleDescription": "Biceps brachii (cơ tay trước) 75%, brachialis (cơ cánh tay) 15%, forearms (cẳng tay) 10%",
-    "lastRecord": {
-      "date": "2026-01-09",
-      "value": "Mức 2"
-    },
-    "category": "Back"
-  },
-  {
-    "sourceRow": 38,
-    "name": "Decline Sit-up",
-    "sourceName": "Decline Sit-up",
-    "muscleDescription": "",
-    "lastRecord": {
-      "date": "2026-05-22",
-      "value": "Yes"
-    },
-    "category": "Core"
-  },
-  {
-    "sourceRow": 39,
-    "name": "Hanging Leg Raise",
-    "sourceName": "Hanging Leg Raise",
-    "muscleDescription": "",
-    "lastRecord": {
-      "date": "2026-12-24",
-      "value": "Yes"
-    },
-    "category": "Core"
-  },
-  {
-    "sourceRow": 40,
-    "name": "Cable Crunch Standing",
-    "sourceName": "Cable Crunch Standing",
-    "muscleDescription": "",
-    "lastRecord": {
-      "date": "2026-12-19",
-      "value": "Mức 8"
-    },
-    "category": "Core"
+    "category": "Lateral delts",
+    "loadMode": "machine-level"
   },
   {
     "sourceRow": 41,
     "name": "Barbell Back Squat",
     "sourceName": "(compound) Barbell Back Squat",
     "muscleDescription": "Gluteus maximus (mông lớn) 30%, Quadriceps (đùi trước) 30%, Hamstrings (đùi sau) 20%, Core & stabilizers (erector spinae, hip stabilizers) 20%",
-    "lastRecord": {
-      "date": "2026-04-10",
-      "value": "20kg/b"
-    },
-    "category": "Legs"
+    "category": "Quadriceps",
+    "loadMode": "load"
   },
   {
-    "sourceRow": 42,
-    "name": "Smith Machine Squat",
-    "sourceName": "Smith Machine Squat",
-    "muscleDescription": "Gluteus maximus (mông lớn) 40%, quadriceps (đùi trước) 35%, hamstrings (đùi sau) & core (trung tâm) 25%",
-    "lastRecord": {
-      "date": "2026-01-02",
-      "value": "20kg/b"
-    },
-    "category": "Back"
+    "sourceRow": 5,
+    "name": "Barbell bench press",
+    "sourceName": "(compound) Barbell bench press",
+    "muscleDescription": "Middle + upper chest 50%, triceps 30%, anterior deltoid (vai trước) 20%",
+    "category": "Chest",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 35,
+    "name": "Barbell Biceps Curl",
+    "sourceName": "Barbell Biceps Curl",
+    "muscleDescription": "Biceps brachii (cơ tay trước) 70%, brachialis (cơ cánh tay) 20%, forearms (cẳng tay) 10%",
+    "category": "Biceps",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 18,
+    "name": "Barbell Front Raise",
+    "sourceName": "Barbell Front Raise",
+    "muscleDescription": "Anterior deltoid (vai trước) 70%, upper chest (ngực trên) 15%, core & stabilizers (cơ trung tâm & ổn định thân) 15%",
+    "category": "Anterior delts",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 13,
+    "name": "Barbell Upright row",
+    "sourceName": "Barbell Upright row",
+    "muscleDescription": "",
+    "category": "Lateral delts",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 23,
+    "name": "Cable Chest Fly (high to low)",
+    "sourceName": "Cable Chest Fly (high to low)",
+    "muscleDescription": "Upper + inner chest 70%, anterior deltoid (vai trước) 20%, triceps 10%",
+    "category": "Chest",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 40,
+    "name": "Cable Crunch Standing",
+    "sourceName": "Cable Crunch Standing",
+    "muscleDescription": "",
+    "category": "Core",
+    "loadMode": "machine-level"
+  },
+  {
+    "sourceRow": 27,
+    "name": "Cable Lat Pulldown",
+    "sourceName": "(compound) Cable Lat Pulldown",
+    "muscleDescription": "Latissimus dorsi (cơ xô) 55%, biceps (cơ tay trước) 25%, rear deltoid (vai sau) & mid-back (lưng giữa) 20%",
+    "category": "Lats",
+    "loadMode": "machine-level"
+  },
+  {
+    "sourceRow": 19,
+    "name": "Cable lateral raise",
+    "sourceName": "Cable lateral raise",
+    "muscleDescription": "Lateral deltoid (vai giữa) 60–65%, anterior deltoid (vai trước) 20–25%, upper trapezius (cơ cầu vai trên) 10–15%, rotator cuff & scapular stabilizers (ổn định vai – bả vai) 5–10%",
+    "category": "Lateral delts",
+    "loadMode": "machine-level"
+  },
+  {
+    "sourceRow": 6,
+    "name": "Chest Press Machine Weight Bench",
+    "sourceName": "(compound) Chest Press Machine Weight Bench",
+    "muscleDescription": "",
+    "category": "Chest",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 26,
+    "name": "Chinup / Pullup",
+    "sourceName": "Chinup / Pullup",
+    "muscleDescription": "",
+    "category": "Lats",
+    "loadMode": "bodyweight"
+  },
+  {
+    "sourceRow": 38,
+    "name": "Decline Sit-up",
+    "sourceName": "Decline Sit-up",
+    "muscleDescription": "",
+    "category": "Core",
+    "loadMode": "bodyweight"
+  },
+  {
+    "sourceRow": 36,
+    "name": "Dumbbell Biceps Curl",
+    "sourceName": "Dumbbell Biceps Curl",
+    "muscleDescription": "Biceps brachii (cơ tay trước) 65%, brachialis (cơ cánh tay) 20%, brachioradialis (cơ cẳng tay ngoài) 15%",
+    "category": "Biceps",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 12,
+    "name": "Dumbbell Lateral Raise (seated)",
+    "sourceName": "Dumbbell Lateral Raise (seated)",
+    "muscleDescription": "Lateral deltoid (vai giữa) 75%, anterior deltoid (vai trước) 15%, upper trapezius (cơ cầu vai trên) 10%",
+    "category": "Lateral delts",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 17,
+    "name": "Dumbbell Seated Shoulder Press",
+    "sourceName": "Dumbbell Seated Shoulder Press",
+    "muscleDescription": "Anterior deltoid (vai trước) 50%, lateral deltoid (vai giữa) 25%, triceps (tay sau) 15%, upper chest (ngực trên) 5%, core & stabilizers (cơ trung tâm & ổn định vai) 5%",
+    "category": "Anterior delts",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 15,
+    "name": "EZ-Bar Skull Crusher",
+    "sourceName": "EZ-Bar Skull Crusher",
+    "muscleDescription": "Upper trapezius (cơ cầu vai trên) 80%, levator scapulae (cơ nâng vai) 15%, rear deltoid (vai sau) 5%",
+    "category": "Triceps",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 31,
+    "name": "Face Pull (Cable)",
+    "sourceName": "Face Pull (Cable)",
+    "muscleDescription": "Rear deltoid (vai sau) 40%, mid & lower trapezius (cơ thang giữa & dưới) 35%, rotator cuff (nhóm xoay vai) 25%",
+    "category": "Rear delts",
+    "loadMode": "machine-level"
   },
   {
     "sourceRow": 43,
-    "name": "Hack Squad Machine",
+    "name": "Hack Squat Machine",
     "sourceName": "Hack Squad Machine",
     "muscleDescription": "",
-    "lastRecord": {
-      "date": "2026-12-22",
-      "value": "60kg/b"
-    },
-    "category": "Back"
+    "category": "Quadriceps",
+    "loadMode": "load"
   },
   {
-    "sourceRow": 44,
-    "name": "45-Degree Leg Press Machine",
-    "sourceName": "(compound) 45-Degree Leg Press Machine",
-    "muscleDescription": "Quadriceps (đùi trước) 50%, gluteus maximus (mông lớn) 30%, hamstrings (đùi sau) 20%",
-    "lastRecord": {
-      "date": "2026-10-29",
-      "value": "50kg/b"
-    },
-    "category": "Back"
-  },
-  {
-    "sourceRow": 45,
-    "name": "Hip Adduction Machine",
-    "sourceName": "Hip Adduction Machine",
-    "muscleDescription": "Adductors (cơ đùi trong) 80%, gluteus medius & minimus (mông giữa & mông nhỏ) 20%",
-    "lastRecord": {
-      "date": "2026-10-26",
-      "value": "Mức 5"
-    },
-    "category": "Back"
+    "sourceRow": 39,
+    "name": "Hanging Leg Raise",
+    "sourceName": "Hanging Leg Raise",
+    "muscleDescription": "",
+    "category": "Core",
+    "loadMode": "bodyweight"
   },
   {
     "sourceRow": 46,
     "name": "Hip Abduction Machine",
     "sourceName": "Hip Abduction Machine",
     "muscleDescription": "Gluteus medius & minimus (mông giữa & mông nhỏ) 70%, tensor fasciae latae – TFL (cơ căng mạc đùi) 30%",
-    "lastRecord": {
-      "date": "2026-10-26",
-      "value": "Mức 5"
-    },
-    "category": "Back"
+    "category": "Glutes",
+    "loadMode": "machine-level"
   },
   {
-    "sourceRow": 47,
-    "name": "Lying Leg Curl Machine",
-    "sourceName": "Lying Leg Curl Machine",
-    "muscleDescription": "Hamstrings (đùi sau) 75%, gluteus maximus (mông lớn) 15%, calves (bắp chân) 10%",
-    "lastRecord": {
-      "date": "2026-10-26",
-      "value": "Mức 7"
-    },
-    "category": "Back"
+    "sourceRow": 45,
+    "name": "Hip Adduction Machine",
+    "sourceName": "Hip Adduction Machine",
+    "muscleDescription": "Adductors (cơ đùi trong) 80%, gluteus medius & minimus (mông giữa & mông nhỏ) 20%",
+    "category": "Adductors",
+    "loadMode": "machine-level"
+  },
+  {
+    "sourceRow": 8,
+    "name": "Incline Chest Press Machine",
+    "sourceName": "Incline Chest Press Machine",
+    "muscleDescription": "Upper chest 55%, anterior deltoid (vai trước) 25%, triceps 20%",
+    "category": "Chest",
+    "loadMode": "machine-level"
+  },
+  {
+    "sourceRow": 7,
+    "name": "Incline Dumbbell Press",
+    "sourceName": "(compound) Incline Dumbbell Press",
+    "muscleDescription": "Upper chest 50%, anterior deltoid (vai trước) 30%, triceps 20%",
+    "category": "Chest",
+    "loadMode": "load"
   },
   {
     "sourceRow": 48,
     "name": "Leg Extension Machine",
     "sourceName": "Leg Extension Machine",
     "muscleDescription": "Quadriceps (đùi trước) 85%, vastus medialis (đùi trong – ổn định gối) 15%",
-    "lastRecord": {
-      "date": "2026-10-26",
-      "value": "Mức 6"
-    },
-    "category": "Back"
+    "category": "Quadriceps",
+    "loadMode": "machine-level"
   },
   {
-    "sourceRow": 49,
-    "name": "Hack Squat Machine",
-    "sourceName": "(compound) Hack Squat Machine",
-    "muscleDescription": "Quadriceps (đùi trước) 55%, gluteus maximus (mông lớn) 30%, hamstrings (đùi sau) & core (trung tâm) 15%",
-    "lastRecord": {
-      "date": "2025-11-29",
-      "value": "15kg/b"
-    },
-    "category": "Back"
+    "sourceRow": 47,
+    "name": "Lying Leg Curl Machine",
+    "sourceName": "Lying Leg Curl Machine",
+    "muscleDescription": "Hamstrings (đùi sau) 75%, gluteus maximus (mông lớn) 15%, calves (bắp chân) 10%",
+    "category": "Hamstrings",
+    "loadMode": "machine-level"
+  },
+  {
+    "sourceRow": 21,
+    "name": "Machine Shoulder Press",
+    "sourceName": "(compound) Machine Shoulder Press",
+    "muscleDescription": "Anterior deltoid (vai trước) 45%, lateral deltoid (vai giữa) 25%, triceps 20%, upper chest (ngực trên) 10%",
+    "category": "Anterior delts",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 11,
+    "name": "Pec Deck Fly / Machine Chest Fly",
+    "sourceName": "Pec Deck Fly / Machine Chest Fly",
+    "muscleDescription": "Chest (inner emphasis) 80%, anterior deltoid (vai trước) 15%, biceps (tay trước – ổn định) 5%",
+    "category": "Chest",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 32,
+    "name": "Pec Deck Reverse",
+    "sourceName": "Pec Deck Reverse",
+    "muscleDescription": "Rear deltoid (vai sau) 45%, mid & lower trapezius (cơ thang giữa & dưới) 35%, external rotators (cơ xoay ngoài vai) 20%",
+    "category": "Rear delts",
+    "loadMode": "machine-level"
+  },
+  {
+    "sourceRow": 20,
+    "name": "Plate-Loaded Shoulder Press",
+    "sourceName": "Plate-Loaded Shoulder Press",
+    "muscleDescription": "Anterior deltoid (vai trước) 55%, lateral deltoid (vai giữa) 20%, triceps 15%, upper chest (ngực trên) 10%",
+    "category": "Anterior delts",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 37,
+    "name": "Preacher Curl Machine",
+    "sourceName": "Preacher Curl Machine",
+    "muscleDescription": "Biceps brachii (cơ tay trước) 75%, brachialis (cơ cánh tay) 15%, forearms (cẳng tay) 10%",
+    "category": "Biceps",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 34,
+    "name": "Reverse biceps curl",
+    "sourceName": "Reverse biceps curl",
+    "muscleDescription": "",
+    "category": "Biceps",
+    "loadMode": "machine-level"
+  },
+  {
+    "sourceRow": 22,
+    "name": "Rotary Lat Pulldown (Muscle D)",
+    "sourceName": "Rotary Lat Pulldown (Muscle D)",
+    "muscleDescription": "Latissimus dorsi (cơ xô) 60%, biceps (cơ tay trước) 20%, mid-back (lưng giữa: rhomboids – cơ trám & trapezius – cơ thang) 20%",
+    "category": "Lats",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 28,
+    "name": "Seated Cable Row",
+    "sourceName": "(compound) Seated Cable Row",
+    "muscleDescription": "Mid-back (lưng giữa) 45%, latissimus dorsi (cơ xô) 30%, biceps (cơ tay trước) 25%",
+    "category": "Mid-back",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 33,
+    "name": "Seated Incline Dumbbell Biceps Curl",
+    "sourceName": "Seated Incline Dumbbell Biceps Curl",
+    "muscleDescription": "Biceps brachii (cơ tay trước) 70%, brachialis (cơ cánh tay) 20%, brachioradialis (cơ cẳng tay ngoài) 10%",
+    "category": "Biceps",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 25,
+    "name": "Selectorized Lat Pulldown Machine",
+    "sourceName": "Selectorized Lat Pulldown Machine",
+    "muscleDescription": "",
+    "category": "Lats",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 4,
+    "name": "Smith Machine Bench Press",
+    "sourceName": "Smith Machine Bench Press",
+    "muscleDescription": "Middle chest 55%, triceps 25%, anterior deltoid (vai trước) 20%",
+    "category": "Chest",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 42,
+    "name": "Smith Machine Squat",
+    "sourceName": "Smith Machine Squat",
+    "muscleDescription": "Gluteus maximus (mông lớn) 40%, quadriceps (đùi trước) 35%, hamstrings (đùi sau) & core (trung tâm) 25%",
+    "category": "Quadriceps",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 10,
+    "name": "Standing Multi Flight",
+    "sourceName": "Standing Multi Flight",
+    "muscleDescription": "",
+    "category": "Chest",
+    "loadMode": "machine-level"
+  },
+  {
+    "sourceRow": 16,
+    "name": "Straight/V-Bar Cable Pushdown",
+    "sourceName": "Straight/V-Bar Cable Pushdown",
+    "muscleDescription": "Upper trapezius (cơ cầu vai trên) 80%, levator scapulae (cơ nâng vai) 15%, rear deltoid (vai sau) 5%",
+    "category": "Triceps",
+    "loadMode": "machine-level"
+  },
+  {
+    "sourceRow": 30,
+    "name": "T-Bar Row Machine",
+    "sourceName": "T-Bar Row Machine",
+    "muscleDescription": "Mid-back (lưng giữa) 40%, latissimus dorsi (cơ xô) 35%, biceps (cơ tay trước) 25%",
+    "category": "Mid-back",
+    "loadMode": "load"
+  },
+  {
+    "sourceRow": 9,
+    "name": "Vertical Chest Press",
+    "sourceName": "(compound) Vertical Chest Press",
+    "muscleDescription": "",
+    "category": "Chest",
+    "loadMode": "machine-level"
+  },
+  {
+    "sourceRow": 24,
+    "name": "Weight Assisted Chin",
+    "sourceName": "(compound) Weight Assisted Chin",
+    "muscleDescription": "",
+    "category": "Lats",
+    "loadMode": "assisted"
   }
 ]
